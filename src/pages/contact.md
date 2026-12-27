@@ -25,8 +25,8 @@ H﻿ier unsere aktuellen Termine für 2027. Diese Aufstellung ist noch nicht kom
 | 1﻿4. - 16.05.27 | Trekdinner on Tour - Fedcon 35 - Bonn |
 | 2﻿1.05.27       | Trekdinner                            |
 | 1﻿8.06.27       | Trekdinner                            |
-| 1﻿6.07.27       | Trekdinner                            |
-| 2﻿0.08.27       | Trekdinner - Grillevent (in Planung)  |
+| 1﻿7.07.27       | Trekdinner - Grillevent (in Planung)  |
+| 2﻿0.08.27       | Trekdinner                            |
 | 17.09.27        | Trekdinner                            |
 | 1﻿5.10.27       | Trekdinner                            |
 | 1﻿9.11.27       | Trekdinner                            |
