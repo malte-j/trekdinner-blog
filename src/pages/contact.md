@@ -6,7 +6,7 @@ map: <iframe
   width="100%" height="100%" frameborder="0" style="border:0"
   allowfullscreen></iframe>
 ---
-Wir treffen uns jeden dritten Freitag im Monat ab 19:30 Uhr in der "urBar" des BTB Oldenburg, Alexanderstraße 207, Oldenburg
+Wir treffen uns jeden dritten Freitag im Monat ab 19:30 Uhr. Unser aktueller Treffpunkt ist das Restaurant "Mykonos im Wiesenkieker", Elsflether Straße 60, 26125 Oldenburg.
 
 Wenn du vorbeischauen möchtest oder noch fragen hast, erreichst du uns über <!--StartFragment-->[](mailto:trekdinner.oldenburg@gmail.com)
 
@@ -14,22 +14,22 @@ kontakt@trekdinner-ol.de
 
 <!--EndFragment-->.
 
-| Datum              | Anlass                                           |
-| ------------------ | ------------------------------------------------ |
-| 1﻿7.01.25          | Trekdinner - Enterprise Day                      |
-| 0﻿8.02.25          | Trekdinner - Kinoevent in Zetel                  |
-| 2﻿1.02.25          | Trekdinner                                       |
-| 2﻿1.03.25          | Trekdinner                                       |
-| 1﻿8.04.25          | Trekdinner                                       |
-| 1﻿6.05.25          | Trekdinner                                       |
-| 3﻿0.05. - 01.06.25 | Trekdinner on tour, Fedcon Bonn                  |
-| 2﻿0.06.25          | Trekdinner                                       |
-| 19.07.25           | Trekdinner - Grillevent (in Planung)             |
-| 1﻿5.08.25          | Trekdinner                                       |
-| 0﻿6.-07.09.25      | Trekdinner auf Tour, Botanika goes space, Bremen |
-| 1﻿9.09.25          | Trekdinner                                       |
-| 17.10.25           | Trekdinner                                       |
-| 2﻿1.11.25          | Trekdinner                                       |
-| 19.12.25           | Weihnachts-Trekdinner                            |
+H﻿ier unsere aktuellen Termine für 2027. Diese Aufstellung ist noch nicht komplett, weitere Aktivitäten sind in Planung.
+
+| Datum           | Anlass                                |
+| --------------- | ------------------------------------- |
+| 15.01.27        | Trekdinner                            |
+| 1﻿9.02.27       | Trekdinner                            |
+| 1﻿9.03.27       | Trekdinner                            |
+| 1﻿6.04.27       | Trekdinner                            |
+| 1﻿4. - 16.05.27 | Trekdinner on Tour - Fedcon 35 - Bonn |
+| 2﻿1.05.27       | Trekdinner                            |
+| 1﻿8.06.27       | Trekdinner                            |
+| 1﻿6.07.27       | Trekdinner                            |
+| 2﻿0.08.27       | Trekdinner - Grillevent (in Planung)  |
+| 17.09.27        | Trekdinner                            |
+| 1﻿5.10.27       | Trekdinner                            |
+| 1﻿9.11.27       | Trekdinner                            |
+| 17.12.27        | Trekdinner Weihnachtsfeier            |
 
 \|
