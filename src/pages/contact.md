@@ -8,7 +8,7 @@ map: <iframe
 ---
 Wir treffen uns jeden dritten Freitag im Monat ab 19:30 Uhr. Unser aktueller Treffpunkt ist das Restaurant "Mykonos im Wiesenkieker", Elsflether Straße 60, 26125 Oldenburg.
 
-Wenn du vorbeischauen möchtest oder noch fragen hast, erreichst du uns über <!--StartFragment-->[](mailto:trekdinner.oldenburg@gmail.com)
+Wenn du vorbeischauen möchtest oder noch Fragen hast, erreichst du uns über <!--StartFragment-->[](mailto:trekdinner.oldenburg@gmail.com)
 
 kontakt@trekdinner-ol.de
 
